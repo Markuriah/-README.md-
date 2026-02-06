@@ -1,0 +1,67 @@
+# Online Library Management System (C++)
+
+## Course Information
+- **Course:** BSD 122 – Object-Oriented Programming 1  
+- **Assignment:** Assignment 1  
+- **Project Title:** Online Library Management System  
+- **Programming Language:** C++  
+- **Paradigm:** Object-Oriented Programming (OOP)
+
+---
+
+## Project Overview
+This project is a console-based **Online Library Management System** developed using **Object-Oriented Programming (OOP)** principles in C++.  
+The system simulates basic library operations such as managing books, managing users, borrowing books, and returning books.
+
+The project demonstrates key OOP concepts including:
+- Encapsulation
+- Abstraction
+- Modularity
+- Reusability
+
+---
+
+## System Features
+- Add books to the library
+- Add users to the library
+- Search for books by ID
+- Borrow available books
+- Return borrowed books
+- Prevent borrowing of already borrowed books
+- Handle invalid borrowing and returning operations
+
+---
+
+## Class Design
+
+### 1. Book Class
+Represents a book in the library.
+- Attributes: Book ID, Title, Author, Borrowing Status
+- Methods: Borrow book, Return book, Get book details
+
+### 2. User Class
+Represents a library user.
+- Attributes: User ID, Name, Borrowed Books
+- Methods: Borrow book, Return book
+
+### 3. Library Class
+Acts as the controller of the system.
+- Manages collections of books and users
+- Coordinates borrowing and returning operations
+
+---
+
+## Technologies Used
+- **Language:** C++
+- **Compiler:** GCC (MinGW)
+- **IDE:** Code::Blocks
+- **Version Control:** Git & GitHub
+
+---
+
+## How to Compile and Run
+
+### Using Command Line
+```bash
+g++ main.cpp -o library
+./library
